@@ -2,7 +2,7 @@
 
 Sviluppo software, intelligenza artificiale e interaction design. Vivo a Torino.
 
-**Portfolio:** https://niccolorivera.github.io · **Email:** riveraniccolo13@gmail.com
+**Portfolio:** https://niccolorivera.github.io · **CV:** [PDF](https://niccolorivera.github.io/cv/Niccolo-Rivera-CV.pdf) · **Email:** riveraniccolo13@gmail.com
 
 ## Formazione
 
@@ -22,7 +22,7 @@ Sviluppo software, intelligenza artificiale e interaction design. Vivo a Torino.
 
 | Progetto | In breve |
 |---|---|
-| [UniMarket](https://niccolorivera.github.io/progetti/unimarket) | Tesi triennale: marketplace universitario in PHP e MySQL, con vulnerabilità volute e versione corretta |
+| [UniMarket](https://github.com/niccolorivera/unimarket-security-lab) | Tesi triennale: marketplace universitario in PHP e MySQL, con vulnerabilità volute e versione corretta |
 | [Smart Document AI](https://github.com/niccolorivera/llm-chatbot-finetuning) | Fine-tuning di DistilBERT e chat RAG sui documenti in locale |
 | [SideQuest](https://github.com/niccolorivera/sidequest-adaptive-wellbeing-app) | Concept di app mobile che propone micro-attività |
 | [Agenda Smart](https://github.com/niccolorivera/agenda-smart-ux-case-study) | User research e raccomandazione ibrida per gestire il tempo |
