@@ -6,7 +6,7 @@ Sviluppo software, intelligenza artificiale e interaction design. Vivo a Torino.
 
 ## Formazione
 
-- **Laurea magistrale** in Servizi Human Centered per Società Digitali, in corso
+- **Laurea magistrale** in Servizi Human Centered per Società Digitali, Università di Torino, dal 2026
 - **Laurea triennale** in Innovazione, Comunicazione e Nuove Tecnologie, Università di Torino, A.A. 2025/2026
 - **Diploma scientifico**, Liceo Galileo Ferraris
 
